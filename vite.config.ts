@@ -7,7 +7,7 @@ import {VitePWA} from 'vite-plugin-pwa';
 
 export default defineConfig(() => {
   return {
-    base: '/Folio-PDF/'
+    base: '/Folio-PDF/',
     plugins: [
       react(),
       tailwindcss(),
@@ -21,7 +21,7 @@ export default defineConfig(() => {
           'pwa-maskable-512x512.png',
         ],
         manifest: {
-          id: '/',
+          id: '/Folio-PDF/',
           name: 'Folio PDF — Offline PDF Editor',
           short_name: 'Folio PDF',
           description:
@@ -30,24 +30,24 @@ export default defineConfig(() => {
           background_color: '#F4F5F7',
           display: 'standalone',
           orientation: 'any',
-          start_url: '/',
-          scope: '/',
+          start_url: '/Folio-PDF/',
+          scope: '/Folio-PDF/',
           categories: ['productivity', 'utilities', 'business'],
           icons: [
             {
-              src: '/pwa-192x192.png',
+              src: '/Folio-PDF/pwa-192x192.png',
               sizes: '192x192',
               type: 'image/png',
               purpose: 'any',
             },
             {
-              src: '/pwa-512x512.png',
+              src: '/Folio-PDF/pwa-512x512.png',
               sizes: '512x512',
               type: 'image/png',
               purpose: 'any',
             },
             {
-              src: '/pwa-maskable-512x512.png',
+              src: '/Folio-PDF/pwa-maskable-512x512.png',
               sizes: '512x512',
               type: 'image/png',
               purpose: 'maskable',
