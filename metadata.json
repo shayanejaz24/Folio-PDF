@@ -1,0 +1,6 @@
+{
+  "name": "Folio PDF",
+  "description": "Free offline PDF editor, signer, and converter for Android, iOS, Windows, and Mac with local browser storage for complete privacy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,66 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-sig-caveat: "Caveat", cursive;
+  --font-sig-dancing: "Dancing Script", cursive;
+  --font-sig-satisfy: "Satisfy", cursive;
+
+  --color-accent: #C83228;
+  --color-accent-hover: #A92820;
+  --color-accent-dark: #E0463B;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    font-family: var(--font-sans);
+  }
+
+  .dark {
+    color-scheme: dark;
+  }
+
+  :not(.dark) {
+    color-scheme: light;
+  }
+
+  /* Tabular numerals helper for crisp counters, zoom %, file sizes, coordinates */
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom subtle scrollbars for desktop workspace */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(100, 105, 115, 0.35) transparent;
+}
+
+.dark * {
+  scrollbar-color: rgba(147, 153, 165, 0.3) transparent;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Safe area padding for iOS notch / Android gesture bar */
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top);
+}
