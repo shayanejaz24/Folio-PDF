@@ -7,6 +7,7 @@ import {VitePWA} from 'vite-plugin-pwa';
 
 export default defineConfig(() => {
   return {
+    base: '/Folio-PDF/'
     plugins: [
       react(),
       tailwindcss(),
