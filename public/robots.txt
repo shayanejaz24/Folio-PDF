@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shayanejaz24.github.io/Folio-PDF/sitemap.xml
